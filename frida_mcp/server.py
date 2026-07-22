@@ -599,17 +599,9 @@ def run_script(js_code: str, timeout_seconds: float = 5.0) -> str:
     with _hook_lock:
         _hook_queue.clear()
 
-    # Wrap user code so that `send` auto-JSONifies objects
+    # Frida 17.x `send` already handles objects natively — no wrapper needed
     wrapped = f"""
     (function() {{
-        var _origSend = send;
-        send = function(data) {{
-            if (typeof data === 'object') {{
-                _origSend(JSON.stringify(data));
-            }} else {{
-                _origSend(String(data));
-            }}
-        }};
         {js_code}
     }})();
     """
