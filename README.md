@@ -27,7 +27,7 @@ A [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server that e
 ### Install from source
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/frida-mcp.git
+git clone https://github.com/cengziyang22-bit/frida-mcp.git
 cd frida-mcp
 pip install -e .
 ```
@@ -35,7 +35,7 @@ pip install -e .
 ### Quick install via pip
 
 ```bash
-pip install git+https://github.com/YOUR_USERNAME/frida-mcp.git
+pip install git+https://github.com/cengziyang22-bit/frida-mcp.git
 ```
 
 ## Configuration
