@@ -1,0 +1,12 @@
+[project]
+name = "frida-mcp"
+version = "0.1.0"
+description = "Frida MCP Server for Windows process introspection and hooking"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.4.0",
+    "frida>=17.0.0",
+]
+
+[project.scripts]
+frida-mcp = "frida_mcp.server:main"
